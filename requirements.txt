@@ -1,0 +1,16 @@
+# agent
+langgraph
+langchain-groq
+langchain-core
+groq
+pydantic
+python-dotenv
+
+# web search
+langchain-tavily
+
+# notebook
+ipykernel
+
+# frontend / API
+streamlit
